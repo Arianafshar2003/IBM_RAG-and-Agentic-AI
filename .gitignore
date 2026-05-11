@@ -1,0 +1,49 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+*.zip
+*.bak
+*.1
+*.2
+
+# Images
+synthetic_recipe_images/
+recipe_images/
+*.png
+*.jpg
+*.jpeg
+!M1L3_new_data_entry_process.jpg
+
+# JSON data files (if too large)
+structured_restaurant_data.json
+augmented_food_recipe.json
+augmented_user_review.json
+Synthetic-User-Reviews.json
+Recipes.json
+Recipes.json.1
+California-Culinary-Map.txt
+California-Culinary-Map.txt.1
+California-Culinary-Map.txt.2
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+EOF
